@@ -2,7 +2,7 @@
 
 > A React recipe search engine powered by TheMealDB API with expandable cooking instructions and a persistent local favorites list.
 
-**Live App:** https://partishthero.github.io/recipe-finder/
+**Live App:** https://partishh.github.io/recipe-finder/
 
 ---
 
